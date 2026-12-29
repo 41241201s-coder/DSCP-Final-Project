@@ -10,4 +10,4 @@ This project analyzes the Obesity Levels dataset from the UCI Machine Learning R
 
 ## Project Report
 
-[Download Project Report](DSCP_Final_Report.docx)
+[Download Project Report](DSCP Final Project.docx)
